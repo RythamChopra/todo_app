@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>Tasks</h2>
+
+    <form id="taskForm">
+        <input type="text" id="title" placeholder="Task title" required>
+        <input type="text" id="description" placeholder="Description">
+        <input type="date" id="due_date">
+        <button type="submit">Add Task</button>
+    </form>
+
+    <hr>
+
+    <ul id="taskList"></ul>
+{% endblock %}

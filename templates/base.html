@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do App</title>
+</head>
+<body>
+    <h1>To-Do List App</h1>
+
+    {% block content %}{% endblock %}
+
+    <!-- Load JS after DOM so it works -->
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
